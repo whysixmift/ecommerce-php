@@ -1,0 +1,31 @@
+
+[
+  {
+    "id": 1,
+    "name": "Modern Smartphone",
+    "description": "A sleek and powerful smartphone with a stunning display and a long-lasting battery.",
+    "price": 699.99,
+    "image": "uploads/phone.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Wireless Headphones",
+    "description": "High-fidelity wireless headphones with noise-cancellation and a comfortable fit.",
+    "price": 199.99,
+    "image": "uploads/headphones.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Smartwatch",
+    "description": "Stay connected and track your fitness with this stylish and feature-packed smartwatch.",
+    "price": 249.99,
+    "image": "uploads/watch.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Laptop",
+    "description": "A powerful and lightweight laptop for work and play.",
+    "price": 1299.99,
+    "image": "uploads/laptop.jpg"
+  }
+]
